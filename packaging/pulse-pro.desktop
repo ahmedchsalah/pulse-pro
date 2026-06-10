@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Pulse Pro
+GenericName=System Monitor
+Comment=Real-time graphical system monitor
+Exec=pulse-pro
+Icon=pulse-pro
+Terminal=false
+Categories=System;Monitor;Utility;
+Keywords=system;monitor;cpu;memory;network;disk;process;
+StartupNotify=true
