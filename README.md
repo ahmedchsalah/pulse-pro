@@ -1,6 +1,6 @@
 # Pulse Pro
 
-A real-time **graphical** system monitor for the desktop. Live charts for CPU,
+A real time **graphical** system monitor for the desktop. Live charts for CPU,
 memory, network and disk I/O, per-core load, temperature sensors, disk
 partitions, network interfaces and a top-processes table — in a clean dark
 dashboard.
